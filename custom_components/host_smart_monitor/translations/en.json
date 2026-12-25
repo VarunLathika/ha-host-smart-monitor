@@ -1,0 +1,85 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Host SMART Monitor",
+        "description": "Monitors local host SATA/ATA and NVMe disk SMART health via UDisks2 over the host system D-Bus.",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "trigger_smart_update": "Actively trigger UDisks2 SMART refresh on each poll"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to UDisks2 on the host system D-Bus (/run/dbus/system_bus_socket).",
+      "no_drives_found": "Connected to UDisks2, but no SMART-enabled physical drives were found.",
+      "unknown": "Unexpected error while probing host drives."
+    },
+    "abort": {
+      "already_configured": "Host SMART Monitor is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Host SMART Monitor Options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "trigger_smart_update": "Actively trigger UDisks2 SMART refresh on each poll"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wear_remaining": {
+        "name": "Wear remaining"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "total_written": {
+        "name": "Total written"
+      },
+      "total_read": {
+        "name": "Total read"
+      },
+      "power_on_hours": {
+        "name": "Power-on hours"
+      },
+      "available_reserved_space": {
+        "name": "Available reserved space"
+      },
+      "power_cycles": {
+        "name": "Power cycles"
+      },
+      "unsafe_shutdowns": {
+        "name": "Unsafe shutdowns"
+      },
+      "reallocated_sectors": {
+        "name": "Reallocated sectors"
+      },
+      "pending_sectors": {
+        "name": "Pending sectors"
+      },
+      "uncorrectable_errors": {
+        "name": "Uncorrectable errors"
+      },
+      "crc_errors": {
+        "name": "UDMA CRC errors"
+      },
+      "smart_status": {
+        "name": "SMART status",
+        "state": {
+          "healthy": "Healthy",
+          "problem": "Problem"
+        }
+      }
+    },
+    "binary_sensor": {
+      "health_problem": {
+        "name": "Health problem"
+      }
+    }
+  }
+}

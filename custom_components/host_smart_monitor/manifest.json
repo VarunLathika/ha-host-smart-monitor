@@ -1,0 +1,12 @@
+{
+  "domain": "host_smart_monitor",
+  "name": "Host SMART Monitor",
+  "codeowners": ["@VarunLathika"],
+  "config_flow": true,
+  "documentation": "https://github.com/VarunLathika/ha-host-smart-monitor",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/VarunLathika/ha-host-smart-monitor/issues",
+  "requirements": ["dbus-fast>=2.0.0"],
+  "version": "0.2.0"
+}
