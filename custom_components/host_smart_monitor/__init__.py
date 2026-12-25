@@ -36,4 +36,4 @@ async def _async_update_listener(hass: HomeAssistant, entry: HostSmartConfigEntr
 
 async def async_unload_entry(hass: HomeAssistant, entry: HostSmartConfigEntry) -> bool:
     """Unload a config entry."""
-    return await hass.config_entries.async_unload_entry(entry, PLATFORMS)
+    return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
